@@ -12,11 +12,11 @@ I believe making physics and astronomy accesible to marginalized groups and the 
 ## Current programs
 
 #### Toronto Public Library (TPL) Astro Events
-Along with other astronomy graduate and undergraduate students, I develop and run public events at TPL branches around the city. These events can be geared towards younger ages (~6-12), teens (~13-17), adults ($$\gtrsim$$17) and combinations of them! Some examples are "Solar Observing parties", "Gravitational Lensing workshops", and "Coding Clubs". Reach out to your local TPL branch to see if they have plans to host a program or check the TPL page **[here](https://tpl.bibliocommons.com/v2/events?q=astronomy)**!
+Along with other astronomy graduate and undergraduate students, I develop and run public events at TPL branches around the city. These events can be geared towards younger ages (~6-12), teens (~13-17), adults ($$\gtrsim$$17) and combinations of them! We hold solar telescope observing sessions, hands-on workshops where kids learn to code, open-form question periods with astronomers, and much more. Reach out to your local TPL branch to see if they have plans to host a program or check the TPL page **[here](https://tpl.bibliocommons.com/v2/events?q=astronomy)**!
 
 #### AstroTours
-On the first Thursday of every month, the UofT Astronomy graduate students host a free lecture geared towards the public from one of the grad students followed by telescope viewings, lab tours and interactive demos! As the logistics coordinator I support the co-chairs and fill in for any other executives of the event.<br>
-**[More information here!](https://www.astro.utoronto.ca/astrotours/)**
+On the first Thursday of every month, the UofT Astronomy graduate students host a free lecture geared towards the public from one of the grad students followed by telescope viewings, lab tours and interactive demos! As the co-driector,  I organize the monthly events and manage the executives of the Astrotours team!.<br>
+**[You can find our next event here :)](https://www.astro.utoronto.ca/astrotours/)**
 
 #### Astronomy on Tap
 Astronomy on Tap (AoT) is a global event started in New York City to introduce astronomy to the public in a digestible (haha) way. Toronto's AoT is one of the largest in the world and is an amazing place to learn about space and maybe win a prize!
